@@ -25,7 +25,7 @@ If you would like to branch off of an issue, simply name the branch `i-<issue nu
 
 # Definition of done
 
-Code that is done and ready to request to be merged into master via a pull request must be compliant with PEP8 standards, unit tested, and make appropriate use of logging. 
+Code that is done and ready to request to be merged into master via a pull request must be compliant with PEP8 standards, commented, unit tested, and make appropriate use of logging. 
 
 ## Unit Testing
 
