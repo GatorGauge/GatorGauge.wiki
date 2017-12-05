@@ -25,24 +25,10 @@ If you would like to branch off of an issue, simply name the branch `i-<issue nu
 
 # Definition of done
 
-Code that is done and ready to request to be merged into master via a pull request must be compliant with PEP8 standards, commented, unit tested, and make appropriate use of logging. 
+Code that is done and ready to request to be merged into master via a pull request must be compliant with PEP8 standards, commented, and unit tested. 
 
 ## Unit Testing
 
 For each program file, create its corresponding test file within the `/tests` directory. The test file should be named `test_<file>_<name>.py`. Ex. If the test file is for the program file `parse_arguments.py`, it should be named `test_parse_arguments.py`. 
 
 Each function, if possible, should be covered by a test case. The test cases should be named `test_<function>_<name>_<condition>_<description>`. Ex. If you are testing the `parse_arguments` function in the `parse_arguments.py` file, a test case may be named `test_parse_arguments_debug_logging_level`. This would indicate that you are testing the `parse_arguments` function with the debug logging level condition. 
-
-## Logging
-
-To log, include the following in each file:
-
-``` 
-import logging
-
-...
-
-logging.info("General (non-technical) comment about how the program is running. Used for normal behavior.")
-logging.debug("More technical comment about how the program is running. May describe inputs and outputs of specific functions. Used for normal behavior")
-logging.error("Comment about what went wrong in the program. Could be used within a catch block or conditional that checks for erroneous activity. Used for abnormal/deleterious behavior.")
-```
